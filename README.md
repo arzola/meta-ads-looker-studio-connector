@@ -1,3 +1,5 @@
+
+
 # Looker Studio Connector for Meta Ads
 
 This Google Apps Script project provides a community connector for Google Looker Studio (formerly Data Studio) to fetch core performance data directly from the Meta (Facebook) Ads Marketing API.
@@ -30,6 +32,7 @@ Follow these steps to set up and deploy the connector:
 *   Go to Google Apps Script: [https://script.google.com/home](https://script.google.com/home)
 *   Create a new project.
 *   Copy the entire content of the `Code.gs` file provided in this repository and paste it into the editor, replacing any default code.
+*   **Important:** Also copy the `appsscript.json` file into your project manifest (`View` > `Project manifest`) to ensure the required OAuth scopes and library dependencies are correctly applied.
 *   **Important:** Add the required `OAuth2` library:
     *   In the script editor, click on "Libraries" (+) in the left sidebar.
     *   In the "Find a Library" field, paste the Script ID for the OAuth2 library: `1B7FSrk5Zi6L1rSxxTDgDEUsPzlukDsi4KGuTMorsTQHhGBzBkMun4iDF`
@@ -128,4 +131,4 @@ Follow these steps to set up and deploy the connector:
     *   Verify the Ad Account ID is correct and you have `ads_read`/`read_insights` permissions.
     *   Test with a smaller date range in Looker Studio.
 *   **`Configuration Error: ...`:** Check the `validateConfig` function logic. The primary validation is for a correctly formatted numerical "Ad Account ID".
-*   **`Meta API Error: ...`:** These errors come directly from Facebook. Check the Meta Marketing API documentation or status pages for information related to the error code or message. It could be permissions, an invalid account ID, or temporary API issues. 
+*   **`Meta API Error: ...`:** These errors come directly from Facebook. Check the Meta Marketing API documentation or status pages for information related to the error code or message. It could be permissions, an invalid account ID, or temporary API issues.
